@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Spanish Vocabulary Tutor</title>
+
+<style>
+body {
+font-family: Arial, sans-serif;
+background: #eef4ff;
+padding: 20px;
+}
+
+.container {
+max-width: 700px;
+margin: 40px auto;
+background: white;
+border-radius: 12px;
+padding: 30px;
+box-shadow: 0 4px 12px rgba(0,0,0,.15);
+}
+
+h1, h2 {
+text-align: center;
+}
+
+input {
+width: 100%;
+padding: 12px;
+margin-top: 10px;
+margin-bottom: 10px;
+box-sizing: border-box;
+}
+
+button {
+width: 100%;
+padding: 12px;
+background: #2563eb;
+border: none;
+color: white;
+border-radius: 8px;
+cursor: pointer;
+}
+
+button:hover {
+background: #1d4ed8;
+}
+
+.hidden {
+display: none;
+}
+
+#question {
+font-size: 28px;
+font-weight: bold;
+text-align: center;
+margin: 25px 0;
+}
+
+#feedback {
+text-align: center;
+min-height: 40px;
+margin-top: 15px;
+font-weight: bold;
+}
+
+.correct {
+color: green;
+}
+
+.incorrect {
+color: red;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>🌟 Spanish Vocabulary Tutor</h1>
+
+<div id="startScreen">
+
+<p>Enter your name:</p>
+
+<input id="studentName" type="text">
+
+<button id="startButton">
+Start Quiz
+</button>
+
+</div>
+
+<div id="quizScreen" class="hidden">
+
+<h2 id="welcome"></h2>
+
+<p id="progress"></p>
+
+<div id="question"></div>
+
+<input id="answerBox" type="text">
+
+<button id="submitButton">
+Submit Answer
+</button>
+
+<div id="feedback"></div>
+
+</div>
+
+<div id="finishScreen" class="hidden">
+
+<h2>🏆 Great Job!</h2>
+
+<p id="results"></p>
+
+</div>
+
+</div>
+
+<script>
+
+const vocab = [
+["Hola","Hello"],
+["Adios","Goodbye"],
+["Disculpe","Excuse me"],
+["Antes","Before"],
+["Vez","Time"],
+["Cientifica","Scientific"],
+["Rodilla","Knee"],
+["Pies","Feet"],
+["Corre","Run"],
+["Cambiar","To change"],
+["Dormir","To sleep"],
+["Tu","
